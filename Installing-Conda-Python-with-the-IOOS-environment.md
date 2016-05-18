@@ -68,6 +68,7 @@ source deactivate  # OSX and Linux
 deactivate  # Windows
 ```
 
+### If Miniconda is not your default python environment...
 If you choose not to add Miniconda Python Distribution to your `~.bashrc` or Windows path, you must remember to activate the IOOS environment.
 The two commands can be chained together on OS X and Linux:
 ```bash
