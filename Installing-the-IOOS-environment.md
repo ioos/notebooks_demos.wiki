@@ -1,15 +1,11 @@
-For IOOS python users we recommend the
-[miniconda](http://conda.pydata.org/miniconda.html).
-Miniconda is a lightweight version of the [Anaconda Scientific Python Distribution](https://store.continuum.io/cshop/anaconda/) and,
-since we will override most of the default packages installed, we recommend the lighter download.
-Bare in mind that the same result can be achieved with the `Anaconda` distribution.
-User can also install the `Anaconda` from miniconda with the command `conda install anaconda` if needed.
+For IOOS python users we recommend the free
+[Miniconda](http://conda.pydata.org/miniconda.html) Python distribution, a lightweight version of the [Anaconda Scientific Python Distribution](https://store.continuum.io/cshop/anaconda/).  While the full Anaconda distribution will also work, it's faster to install Miniconda, and you install only the packages you need.  If for some reason you decide later that you want the full Anaconda distribution, you can install it by typing `conda install anaconda`.
 
 ## Install
 
-Download and install the appropriated miniconda installer at http://conda.pydata.org/miniconda.html.
+Download and install the appropriate Miniconda installer from http://conda.pydata.org/miniconda.html.
 
-If using Linux you can just copy and paste the following lines:
+For Linux you can just copy and paste the following lines:
 
 ```shell
 url=https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
@@ -19,43 +15,46 @@ export PATH=$HOME/miniconda3/bin:$PATH
 conda update --yes --all
 ```
 
-OS X users can change the URL above to https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh and use the commands.
+For OS X, you can cut-and-paste this:
+```shell
+url=https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
+curl $url -o miniconda.sh
+bash miniconda.sh -b
+export PATH=$HOME/miniconda3/bin:$PATH   
+conda update --yes --all
+```
+With Miniconda/Anaconda you can create environments that use any Python version (e.g. Python 2.7 or Python 3.x). You should install the latest Python 3.5, and if find out later you need a Python 2.7 environment, you can create one.  Windows users also need to choose between 32-bit (old Windows XP) or 64-bit (modern Windows) versions.
 
-There are options for Python 2.7 and Python 3.x.
-It does not really matter which one you choose as you can install another Python version in separated environments, so go straight for the latest Python 3.5. Windows users also need to choose between 32-bit (old Windows XP) or 64-bit (modern Windows) versions.
+Caveat: We recommend most Windows users to make the `Miniconda` Python distribution their default Python (leave the boxes checked by default on the installation script).  If you are using ESRI ArcMap, which includes it's own Python distribution, however, you should _uncheck_ the boxes in the install script so that Miniconda/Anaconda is _not_ made your default Python or added to your path. 
 
-Caveat: We strongly recommend Windows users to make the `miniconda` Python distribution their default Python,
-but that might not be desired if you already have another distribution, like ESRI Python.
-
-On OS X and Linux we do not recommend to add
-
+On OS X and Linux we recommend to add the following line to your `~/.bashrc` file to make Miniconda the Python environment found first: 
+```
 export PATH=$HOME/miniconda3/bin:$PATH
-
-in the `.bashrc` file or similar to avoid making `miniconda` the default python.
-We recommend to always export it to the `PATH` when needed or to write a script to help do so.
+```
 
 ## Create the IOOS environment
-
 Download the [environment.yml](https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml) file.
-This files is a list of software that will be installed in a `conda` virtual environment named `IOOS`.
-You can edit the file to add/remove software and/or renamed the environment name.
+This file is just a list of Python packages that will be installed in a new `conda` virtual environment named `IOOS`.
+You can edit the file to add/remove software and/or rename the environment name.
 
-### All platforms
 Download the [environment.yml](https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml) by right clicking with the mouse and choosing
 `save as...`
 
-### Linux and OS X command line
+or on Linux and OS X, use these commands to download: 
 ```bash
 url=https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml
 curl $url -o environment.yml
 ```
 
-Once you download the `environment.yml` you can install the software stack in the environment.
-Open a terminal Window, where you saved the file above,
-and type the following commands:
+From the directory where you saved the file above, type the following commands in the terminal or Windows command prompt:
 ```bash
 conda env create environment.yml
+```
+then activate by typing:
+```bash
 source activate IOOS  # OS X and Linux
+```
+```bash
 activate IOOS  # Windows
 ```
 
@@ -64,11 +63,13 @@ If you want to leave the IOOS environment and return to the root Anaconda enviro
 you can type
 ```bash
 source deactivate  # OSX and Linux
+```
+```bash  
 deactivate  # Windows
 ```
 
-If the miniconda Python Distribution is not in your path you must remember to always add it to the path in order to activate the IOOS environment.
-The two commands can be chained into one on OS X and Linux:
+If you choose not to add Miniconda Python Distribution to your `~.bashrc` or Windows path, you must remember to activate the IOOS environment.
+The two commands can be chained together on OS X and Linux:
 ```bash
 export PATH=$HOME/miniconda3/bin:$PATH && source activate IOOS
 ```
