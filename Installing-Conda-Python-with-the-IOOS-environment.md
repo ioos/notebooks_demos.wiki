@@ -23,16 +23,16 @@ bash miniconda.sh -b
 export PATH=$HOME/miniconda3/bin:$PATH   
 conda update --yes --all
 ```
-With Miniconda/Anaconda you can create environments that use any Python version (e.g. Python 2.7 or Python 3.x). You should install the latest Python 3.5, and if find out later you need a Python 2.7 environment, you can create one.  Windows users also need to choose between 32-bit (old Windows XP) or 64-bit (modern Windows) versions.
+With Anaconda you can create environments that use any Python version (e.g. Python 2.7 or Python 3.x). You should install the latest Python 3.5, and if find out later you need a Python 2.7 environment, you can create one.  Windows users also need to choose between 32-bit (old Windows XP) or 64-bit (modern Windows) versions.
 
-Caveat: We recommend most Windows users to make the `Miniconda` Python distribution their default Python (leave the boxes checked by default on the installation script).  If you are using ESRI ArcMap, which includes it's own Python distribution, however, you should _uncheck_ the boxes in the install script so that Miniconda/Anaconda is _not_ made your default Python or added to your path. 
+On Windows, if you are using ESRI ArcGis (which installs a default Python) you should _uncheck_ the boxes in the install script so that Anaconda is _not_ made your default Python or added to your path.  If you are not using ArcGIS you should leave the boxes in the install script checked. 
 
-On OS X and Linux we recommend to add the following line to your `~/.bashrc` file to make Miniconda the Python environment found first: 
+On OS X and Linux we recommend to add the following line to your `~/.bashrc` file to make Anaconda the Python environment found first: 
 ```
 export PATH=$HOME/miniconda3/bin:$PATH
 ```
 
-## Create the IOOS environment
+## Create the IOOS Anaconda environment
 Download the [environment.yml](https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml) file.
 This file is just a list of Python packages that will be installed in a new `conda` virtual environment named `IOOS`.
 You can edit the file to add/remove software and/or rename the environment name.
