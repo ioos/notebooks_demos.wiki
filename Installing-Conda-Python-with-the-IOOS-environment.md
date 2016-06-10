@@ -50,7 +50,9 @@ From the directory where you saved the file above, type the following commands i
 ```bash
 conda env create environment.yml
 ```
-then activate by typing:
+(lots of packages get downloaded here, so this will take a while, perhaps 15 minutes...) 
+
+Once it's done building, you can activate the environment by typing:
 ```bash
 source activate IOOS  # OS X and Linux
 ```
