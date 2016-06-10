@@ -77,9 +77,16 @@ The two commands can be chained together on OS X and Linux:
 export PATH=$HOME/miniconda3/bin:$PATH && source activate IOOS
 ```
 
-On Windows, if you chose to install the distribution as your default Python,
-all you need to do is to activate the environment `activate IOOS`.
-If you chose to **not** add the Anaconda distribution as your default Python you will need to start it using the Anaconda terminal icon.
+On Windows, if you chose to install the Anaconda distribution as your default Python, type `activate IOOS`.
+If you chose to not add the Anaconda distribution as your default Python type:
+```
+C:\Users\rsignell\AppData\Local\Continuum\Miniconda3\Scripts\activate
+activate IOOS
+```
+Then to start the notebook, just type:
+```
+jupyter notebook
+```
 
 # Why we use and recommend Anaconda
 
