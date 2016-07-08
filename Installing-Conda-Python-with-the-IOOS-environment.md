@@ -3,7 +3,7 @@ For IOOS python users we recommend the free
 
 ## Install
 
-Download and install the appropriate Miniconda installer from http://conda.pydata.org/miniconda.html.
+Download and install the appropriate Miniconda installer from http://conda.pydata.org/miniconda.html. With Anaconda you can create environments that use any Python version (e.g. Python 2.7 or Python 3.x). You should install the latest Python 3.5, and if find out later you need a Python 2.7 environment, you can create one.  Windows users also need to choose between 32-bit (old Windows XP) or 64-bit (modern Windows) versions.
 
 #### Linux 
 Copy-and-paste this:
@@ -15,6 +15,10 @@ bash miniconda.sh -b
 export PATH=$HOME/miniconda3/bin:$PATH
 conda update --yes --all
 ```
+We also recommend to add the following line to your `~/.bashrc` file to make Anaconda the Python environment found first: 
+```
+export PATH=$HOME/miniconda3/bin:$PATH
+```
 
 #### OS X
 Copy-and-paste this:
@@ -25,7 +29,11 @@ bash miniconda.sh -b
 export PATH=$HOME/miniconda3/bin:$PATH   
 conda update --yes --all
 ```
-With Anaconda you can create environments that use any Python version (e.g. Python 2.7 or Python 3.x). You should install the latest Python 3.5, and if find out later you need a Python 2.7 environment, you can create one.  Windows users also need to choose between 32-bit (old Windows XP) or 64-bit (modern Windows) versions.
+We also recommend to add the following line to your `~/.bashrc` file to make Anaconda the Python environment found first: 
+```
+export PATH=$HOME/miniconda3/bin:$PATH
+```
+
 
 #### Windows
 Run the installer.  Choose "For just myself" instead of "For all users".  If you are not using ArcGIS you should leave the boxes in the install script checked.  If you are using ESRI ArcGis (which installs a default Python) you should _uncheck_ the boxes in the install script so that Anaconda is _not_ made your default Python or added to your path.  You then need to activate conda by opening a command prompt terminal and typing:
@@ -35,10 +43,7 @@ conda install console-shortcut
 ```
 which will give you a "Anaconda Prompt" you can use in the future to type conda commands. (Look in "Start Menu=>All Programs=>Anaconda3)
 
-On OS X and Linux we recommend to add the following line to your `~/.bashrc` file to make Anaconda the Python environment found first: 
-```
-export PATH=$HOME/miniconda3/bin:$PATH
-```
+
 
 ## Create the IOOS Anaconda environment
 Download the [environment.yml](https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml) file.
