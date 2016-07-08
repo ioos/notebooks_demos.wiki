@@ -103,6 +103,6 @@ Check out [Travis Oliphant's blog piece](http://technicaldiscovery.blogspot.com/
 
 # How to get help
 
-Raise an issue [here](https://github.com/ioos/notebooks_demos/issues)
-Please get help on the [IOOS-tech Google Group](https://groups.google.com/forum/?hl=en#!forum/ioos_tech)
+* Raise an issue [here](https://github.com/ioos/notebooks_demos/issues)
+* Please get help on the [IOOS-tech Google Group](https://groups.google.com/forum/?hl=en#!forum/ioos_tech)
 
