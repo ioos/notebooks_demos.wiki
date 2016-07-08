@@ -86,7 +86,6 @@ The two commands can be chained together on OS X and Linux:
 export PATH=$HOME/miniconda3/bin:$PATH && source activate IOOS
 ```
 
-```
 On all systems, to start the Juptyter notebook, just type:
 ```
 jupyter notebook
@@ -104,5 +103,6 @@ Check out [Travis Oliphant's blog piece](http://technicaldiscovery.blogspot.com/
 
 # How to get help
 
+Raise an issue [here](https://github.com/ioos/notebooks_demos/issues)
 Please get help on the [IOOS-tech Google Group](https://groups.google.com/forum/?hl=en#!forum/ioos_tech)
 
