@@ -5,7 +5,8 @@ For IOOS python users we recommend the free
 
 Download and install the appropriate Miniconda installer from http://conda.pydata.org/miniconda.html.
 
-For Linux you can just copy and paste the following lines:
+#### Linux 
+Copy-and-paste this:
 
 ```shell
 url=https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
@@ -15,7 +16,8 @@ export PATH=$HOME/miniconda3/bin:$PATH
 conda update --yes --all
 ```
 
-For OS X, you can cut-and-paste this:
+#### OS X
+Copy-and-paste this:
 ```shell
 url=https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
 curl $url -o miniconda.sh
@@ -25,7 +27,8 @@ conda update --yes --all
 ```
 With Anaconda you can create environments that use any Python version (e.g. Python 2.7 or Python 3.x). You should install the latest Python 3.5, and if find out later you need a Python 2.7 environment, you can create one.  Windows users also need to choose between 32-bit (old Windows XP) or 64-bit (modern Windows) versions.
 
-On Windows, you should choose to install "For just myself" instead of "For all users".  If you are not using ArcGIS you should leave the boxes in the install script checked.  If you are using ESRI ArcGis (which installs a default Python) you should _uncheck_ the boxes in the install script so that Anaconda is _not_ made your default Python or added to your path.  You then need to activate conda by opening a command prompt terminal and typing:
+#### Windows
+Run the installer.  Choose "For just myself" instead of "For all users".  If you are not using ArcGIS you should leave the boxes in the install script checked.  If you are using ESRI ArcGis (which installs a default Python) you should _uncheck_ the boxes in the install script so that Anaconda is _not_ made your default Python or added to your path.  You then need to activate conda by opening a command prompt terminal and typing:
 ```
 %USERPROFILE%\AppData\Local\Continuum\Miniconda3\Scripts\activate
 conda install console-shortcut
