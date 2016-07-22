@@ -39,7 +39,7 @@ export PATH=$HOME/miniconda3/bin:$PATH
 Run the installer.  Choose "For just myself" instead of "For all users".  If you are not using ArcGIS you should leave the boxes in the install script checked.  If you are using ESRI ArcGis (which installs a default Python) you should _uncheck_ the boxes in the install script so that Anaconda is _not_ made your default Python or added to your path.  You then need to activate conda by opening a command prompt terminal and typing:
 ```
 %USERPROFILE%\AppData\Local\Continuum\Miniconda3\Scripts\activate
-conda install console-shortcut
+conda install console_shortcut
 ```
 which will give you a "Anaconda Prompt" you can use in the future to type conda commands. (Look in "Start Menu=>All Programs=>Anaconda3)
 
