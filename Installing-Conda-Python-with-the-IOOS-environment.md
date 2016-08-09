@@ -53,7 +53,6 @@ fi
 curl $url -o miniconda.sh
 bash miniconda.sh -b
 export PATH=$HOME/miniconda3/bin:$PATH
-conda update --yes --all
 ```
 
 We also recommend to add the following line to your `~/.bashrc` file to make Miniconda the Python found first than the system Python:
@@ -76,9 +75,12 @@ From the directory where you saved the file above,
 type the following commands in the terminal or Windows command prompt:
 
 ```bash
+conda config --add channels conda-forge --force
+conda update --yes --all
 conda env create environment.yml
 ```
 
+The first two, adding an extra channel and updating, are optional but recommended.
 (Lots of packages get downloaded here! This step will take a while...)
 
 Once it's done building the environment,
