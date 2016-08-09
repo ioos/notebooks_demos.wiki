@@ -7,7 +7,7 @@ and you install only the packages you need.
 If for some reason you decide later that you want the full Anaconda distribution,
 you can install it by typing `conda install anaconda` using miniconda.
 
-### Install
+## Install
 
 Download and install the appropriate Miniconda installer from [http://conda.pydata.org/miniconda.html](http://conda.pydata.org/miniconda.html).
 With Anaconda you can create environments that use any Python version (e.g. Python 2.7 or Python 3.5).
@@ -16,7 +16,7 @@ and if find out later you need a Python 2.7 environment,
 you can create one.
 Windows users also need to choose between 32-bit (old Windows XP) or 64-bit (modern Windows) versions.
 
-#### Windows
+### Windows
 
 Run the installer.
 Choose *For all users* instead *For just myself* to `miniconda` is installed outside
@@ -40,7 +40,7 @@ conda install console_shortcut
 which will give you a "Anaconda Prompt" you can use in the future to type `conda` commands.
 (Look in "Start Menu=>All Programs=>Anaconda3)
 
-#### Linux/OS X
+### Linux/OS X
 
 Copy-and-paste this:
 
@@ -61,7 +61,7 @@ We also recommend to add the following line to your `~/.bashrc` file to make Min
 export PATH=$HOME/miniconda3/bin:$PATH
 ```
 
-### Create the IOOS Anaconda environment
+## Create the IOOS Anaconda environment
 
 Download the [environment.yml](https://raw.githubusercontent.com/ioos/notebooks_demos/master/environment.yml) file by right clicking with the mouse and choosing `save as...`,
 or, on `OS X` and `Linux`, use these commands to download:
@@ -95,7 +95,7 @@ source activate IOOS  # OSX and Linux
 You can edit the file to add/remove software,
 and/or rename the environment name if you need more environments for different tasks.
 
-### Exiting the IOOS environment
+## Exiting the IOOS environment
 
 If you want to leave the IOOS environment and return to the root environment,
 you can type
@@ -105,7 +105,7 @@ deactivate  # Windows
 source deactivate  # OSX and Linux
 ```
 
-## If Miniconda is not your default python environment...
+# If Miniconda is not your default python environment...
 
 If you choose not to add Miniconda Python Distribution to your `~.bashrc` or Windows path,
 you must remember to activate the IOOS environment every time,
@@ -122,7 +122,7 @@ On all systems, to start the Jupyter notebook, just type:
 jupyter notebook
 ```
 
-## Why we use and recommend Anaconda
+# Why we use and recommend Anaconda
 
 Anaconda users can just `conda install`,
 which installs not only binary packages for their platform,
@@ -132,7 +132,7 @@ more powerful than python wheels.
 System-level installation of libraries and admin privileges are not required.
 Check out [Travis Oliphant's blog piece](http://technicaldiscovery.blogspot.com/2013/12/why-i-promote-conda.html) for more info.
 
-## How to get help
+# How to get help
 
 * Raise an issue [here](https://github.com/ioos/notebooks_demos/issues)
 * Please get help on the [IOOS-tech Google Group](https://groups.google.com/forum/?hl=en#!forum/ioos_tech)
