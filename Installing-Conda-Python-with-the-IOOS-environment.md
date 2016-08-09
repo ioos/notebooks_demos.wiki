@@ -86,7 +86,7 @@ you can activate the environment by typing:
 
 ```bash
 activate IOOS  # Windows
-source activate IOOS  # OS X and Linux
+source activate IOOS  # OSX and Linux
 ```
 
 **ASIDE 2:** This file is just a list of Python packages that will be installed in a new `conda` virtual environment named `IOOS`.
@@ -111,7 +111,7 @@ by typing in a command prompt
 
 ```
 C:\Miniconda3\Scripts\activate IOOS  # Windows
-export PATH=$HOME/miniconda3/bin:$PATH && source activate IOOS  # OS X and Linux
+export PATH=$HOME/miniconda3/bin:$PATH && source activate IOOS  # OSX and Linux
 ```
 
 On all systems, to start the Jupyter notebook, just type:
