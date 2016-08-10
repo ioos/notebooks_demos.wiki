@@ -67,7 +67,7 @@ Download the [environment.yml](https://raw.githubusercontent.com/ioos/notebooks_
 or, on `OS X` and `Linux`, use these commands to download:
 
 ```bash
-url=https://raw.githubusercontent.com/ioos/conda-recipes/master/environment.yml
+url=https://raw.githubusercontent.com/ioos/notebooks_demos/master/environment.yml
 curl $url -o environment.yml
 ```
 
