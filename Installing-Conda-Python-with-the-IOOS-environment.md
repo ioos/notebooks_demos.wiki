@@ -1,1 +1,1 @@
-Please go to: http://ioos.github.io/notebooks_demos/other_resources/
+Please see the [updated instructions on installing Python with the IOOS environment]( http://ioos.github.io/notebooks_demos/other_resources)
