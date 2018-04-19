@@ -1,1 +1,1 @@
-Updated instructions on how to install Conda with the IOOS environment are here: https://github.com/ioos/notebooks_demos/wiki/Installing-Conda-Python-with-the-IOOS-environment
+Please go to: http://ioos.github.io/notebooks_demos/other_resources/
