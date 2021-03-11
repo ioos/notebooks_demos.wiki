@@ -6,6 +6,7 @@ This wiki page documents the procedures for:
 1. [Merging](#merging) approved notebooks for inclusion into the Code Gallery;
 1. [Announcing](#announcing) the new notebooks to the community; and 
 1. [Logging any bugs](#logging-bugs) that are found in the Code Gallery.
+1. Managing the IOOS Data Demo Center Project Board.
 
 ## Requesting new notebooks
 * New notebooks should be requested by adding a [ticket](https://github.com/ioos/notebooks_demos/issues/new) to this GitHub repository. The ticket should contain the following information:
@@ -82,3 +83,15 @@ When new notebooks, or significant changes to the site, are merged and pushed ou
 
 ## Logging bugs or changes
 1. Bugs should be reported through tickets in this repository. Be sure to include the notebook where the problem is found. Include a clear description of the issue or change that is needed.
+
+## Managing IOOS Data Demo Center Project Board
+The [project board](https://github.com/orgs/ioos/projects/1) captures the current progress on notebooks and adjustments to the IOOS Data Demo Center.
+
+| **Column name** | **Purpose** |
+------------------|--------------
+Icebox | Back burner tickets to keep in the fray.
+Backlog | Tickets to be worked on next.
+Working | Tickets actively being contributed to.
+Needs Review | Tickets where a PR has been requested to merge.
+Announcement | Tickets that have been merged and an announcement needs to be made.
+Done | All completed tickets.
