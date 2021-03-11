@@ -41,7 +41,9 @@ If you would like to work on a notebook that has been proposed, follow these ste
    1. This is the same as creating a PR, you just use the drop-down and select Create Draft Pull Request, then click Draft Pull Request.
 1. Link the PR to the ticket requesting the new notebook. 
    1. On the right hand side of the PR there is an option for `Linked issues`. Type the number for the issue there (or scroll through the tickets until you find the one of interest). 
+   1. **Admin** Move the Project card from `Backlog` to `Working`.
 1. When you are ready for it to be merged, in the PR click `Ready for review`.
+   1. **Admin** Move the Project card from `Working` to `Needs Review`.
 
 ## Reviewing
 See [pull request reviews](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-reviews) for more information on reviewing PRs.
@@ -49,7 +51,7 @@ See [pull request reviews](https://docs.github.com/en/github/collaborating-with-
 
 1. When the PR is `Ready for review`, the reviewer should:
    1. Try running the entire notebook. Typically by selecting from the **Kernel** dropdown `Restart and Run All`.
-      1. Any errors here should be logged and fixed or reported back to the PR.
+      1. Any errors here should be logged and fixed or reported back to the PR. **Admin** move the Project card from `Needs Review` to `Working`.
    1. Review the notebook for understandability.
       1. Does the notebook clearly describe the processes happening in each cell? Does it provide context?
    1. Review the code to ensure it's doing what it's supposed to.
@@ -65,11 +67,18 @@ For Admins:
    1. If there are issues, submit a new PR to resolve the issues.
 
 ## Announcing
-New notebooks, or significant changes to the site, should be announced through the following channels.
-1. EOTO
-1. ioos_tech mail list
-1. dmac mail list
-1. Twitter/FB.
+When new notebooks, or significant changes to the site, are merged and pushed out, follow this procedure:
+1. **Admin** Move the appropriate Project card to [Announcement](https://github.com/orgs/ioos/projects/1#column-13186308). 
+1. Draft announcement text.
+   1. Include a brief summary of the new release.
+   1. Include any relevant links to the demo center.
+1. Distribute text through the following channels.
+   1. IOOS bi-weekly
+   1. EOTO
+   1. ioos_tech mail list
+   1. dmac mail list
+   1. Twitter/FB.
+   1. Appropriate slack channels
 
 ## Logging bugs or changes
 1. Bugs should be reported through tickets in this repository. Be sure to include the notebook where the problem is found. Include a clear description of the issue or change that is needed.
