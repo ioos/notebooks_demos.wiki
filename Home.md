@@ -113,7 +113,9 @@ Keep your local master up-to-date with the upstream master ([walkthough](https:/
 ```
 $ git fetch upstream
 $ git pull upstream/master master
+```
 OR
+```
 $ git merge upstream/master master
 ```
 
