@@ -95,3 +95,28 @@ Working | Tickets actively being contributed to.
 Needs Review | Tickets where a PR has been requested to merge.
 Announcement | Tickets that have been merged and an announcement needs to be made.
 Done | All completed tickets.
+
+## Local management of notebooks_demo
+This section walks through one way to manage the notebooks_demo git repository on your local machine.
+
+Clone your fork of the notebooks_demo repository to a known location on your machine: 
+
+```$ git clone https://github.com/MathewBiddle/notebooks_demos.git```
+
+Set the upstream branch to the ioos/notebooks_demos repository:
+
+```$ git remote add upstream https://github.com/ioos/notebooks_demos.git```
+
+Keep your local master up-to-date with the upstream master ([walkthough](https://stefanbauer.me/articles/how-to-keep-your-git-fork-up-to-date)):
+
+```
+$ git fetch upstream
+$ git pull upstream/master master
+OR
+$ git merge upstream/master master
+```
+
+Recommended to rebase:
+```
+$ git rebase upstream/master
+```
