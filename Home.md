@@ -120,3 +120,8 @@ Recommended to rebase:
 ```
 $ git rebase upstream/master
 ```
+
+Push your local repo up to your fork in GitHub.
+```
+$ git push
+```
