@@ -119,7 +119,7 @@ OR
 $ git merge upstream/master master
 ```
 
-Recommended to rebase:
+Rebase (if needed):
 ```
 $ git rebase upstream/master
 ```
