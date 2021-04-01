@@ -7,7 +7,7 @@ This wiki page documents the procedures for:
 1. [Announcing](#announcing) the new notebooks to the community; and 
 1. [Logging any bugs](#logging-bugs) that are found in the Code Gallery.
 1. Managing the IOOS Data Demo Center [Project Board](#managing-ioos-data-demo-center-project-board).
-1. [Local management](local-management-of-notebooks_demo) of the notebooks_demo repository.
+1. [Local management](#local-management-of-notebooks_demo) of the notebooks_demo repository.
 
 ## Requesting new notebooks
 * New notebooks should be requested by adding a [ticket](https://github.com/ioos/notebooks_demos/issues/new) to this GitHub repository. The ticket should contain the following information:
