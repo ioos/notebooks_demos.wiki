@@ -17,3 +17,6 @@
    ```jekyll serve --config _config.yml,_config_dev.yml --watch --verbose --incremental```
 
    * Note this still has issues with the code gallery page. It only returns an index.
+
+
+* For more information on deploying the ioos_jekyll_theme locally, see [this documentation](https://ioos.github.io/ioos-documentation-jekyll-skeleton/howto.html). 
