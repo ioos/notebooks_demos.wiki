@@ -25,6 +25,11 @@ jupyter-book build jupyterbook/
 ```
 The command should be run relative to the `jupyterbook/` directory.
 
+If you are in the `jupyterbook/` directory, you can build the book using
+```
+juyter-book build .
+```
+
 ## View the built JupyterBook
 Your book's HTML pages are here:
 ```
@@ -36,7 +41,7 @@ jupyterbook\_build\html\index.html
 ```
 Or, use the full link displayed in the terminal to view the website.
 
-## Clean up the books generated files
+## Clean up the book's generated files
 To entirely remove the folders in the `_build/` directory:
 ```
 jupyter-book clean jupyterbook/ --all
