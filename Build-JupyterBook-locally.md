@@ -12,7 +12,7 @@ Install jupyter-book:
 ```
 conda install jupyter-book
 ```
-Clone the notebooks_demo repository.
+Clone the [notebooks_demo](https://github.com/ioos/notebooks_demos) repository.
 ```
 git clone https://github.com/ioos/notebooks_demos.git
 ```
