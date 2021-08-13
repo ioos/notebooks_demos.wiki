@@ -1,1 +1,1 @@
-Please see the [updated instructions on installing Python with the IOOS environment]( http://ioos.github.io/notebooks_demos/other_resources)
+Please see the [updated instructions on installing Python with the IOOS environment]( https://ioos.github.io/notebooks_demos/content/ioos_installation_conda.html)
