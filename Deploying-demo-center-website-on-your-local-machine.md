@@ -1,3 +1,6 @@
+## _DEPRECATED_ 
+As of 2021-08-31 we are no longer using jekyll for the site. Please see [Build JupyterBook locally](https://github.com/ioos/notebooks_demos/wiki/Build-JupyterBook-locally) for current instructions.
+
 **Requirements:**
 * Git: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 * Ruby: https://idratherbewriting.com/documentation-theme-jekyll/mydoc_install_jekyll_on_windows.html
